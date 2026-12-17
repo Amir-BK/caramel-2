@@ -5,3 +5,4 @@ __pycache__/
 generations/
 weights/
 *.safetensors
+samples/
