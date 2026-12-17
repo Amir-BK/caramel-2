@@ -98,8 +98,10 @@ class RotaryTable:
     def slice(self, length, offset=0):
         return self.cos[offset:offset + length], self.sin[offset:offset + length]
 
-    def at(self, pos: int):
-        return self.cos[pos][None, None, None, :], self.sin[pos][None, None, None, :]
+    def at(self, pos):
+        # pos: 1-element int64 tensor on the device (graph-capturable)
+        hd = self.cos.shape[-1]
+        return self.cos.index_select(0, pos).view(1, 1, 1, hd), self.sin.index_select(0, pos).view(1, 1, 1, hd)
 
 
 class RMSNorm(nn.Module):
@@ -153,12 +155,12 @@ class Attention(nn.Module):
             mask = torch.ones(L, S, dtype=torch.bool, device=x.device).tril(S - L)
         return self._attend(q, k, v, mask), (k, v)
 
-    def step(self, x, rope, kc, vc, pos: int, mask):
+    def step(self, x, rope, kc, vc, pos, mask):
         q, k, v = self._qkv(x)
         if rope is not None:
             q, k = _apply_rope(q, k, *rope)
-        kc[:, :, pos] = k[:, :, 0]
-        vc[:, :, pos] = v[:, :, 0]
+        kc.index_copy_(2, pos, k)
+        vc.index_copy_(2, pos, v)
         return self._attend(q, kc, vc, mask)
 
 
@@ -552,13 +554,15 @@ class CaramelEngine:
         self.model.to(dev).eval()
         self.vocoder = CaramelVocoder(weights_dir / "vocoder.safetensors", self.cfg["vocoder_rates"], dev)
         self._sched_cache = {}
+        self._graphs = {}
+        self.use_graphs = self.device.type == "cuda"
         self.last_info = {}
 
     def _get_schedule(self, n_steps, schedule):
         key = (n_steps, schedule)
         if key not in self._sched_cache:
             t_span, w_np, zero = _guidance_schedule(n_steps, schedule)
-            dts = [float(d) for d in (t_span[:-1] - t_span[1:])]
+            dts = [torch.tensor(float(d), dtype=torch.float32, device=self.device) for d in (t_span[:-1] - t_span[1:])]
             ws = [float(w) for w in w_np]
             t_embs = self.model.estimator.time_table(t_span, self.dtype, self.device)
             self._sched_cache[key] = (dts, ws, t_embs, zero)
@@ -571,19 +575,62 @@ class CaramelEngine:
         st = (pf * nf).sum(1, keepdim=True) / ((nf * nf).sum(1, keepdim=True) + 1e-8)
         base = neg_v * st.reshape(b, 1, 1).to(pos_v.dtype)
         guided = base + (w_s * (pos_v - base).float()).to(pos_v.dtype)
-        return x - (torch.tensor(dt_s, dtype=torch.float32).to(x.dtype)) * guided
+        return x - dt_s.to(x.dtype) * guided
 
     def _ar_step(self, lm_h, pred_feat, pos, caches, cache_len):
         m = self.model
         bk, bv, rk, rv = caches
         stop = torch.argmax(m.stop_head(F.silu(m.stop_proj(lm_h))), dim=-1)
         emb = m.enc_to_lm_proj(m.feat_encoder(pred_feat[:, None, :, :]))
-        mask = (torch.arange(cache_len, device=self.device) <= pos)[None, None, None, :]
+        mask = (torch.arange(cache_len, device=self.device) <= pos)[None, None, None, :]  # pos: (1,) tensor
         nlm = m.base_lm.step(emb, bk, bv, pos, mask)
         nlm_q = m.fsq_layer(nlm)
         rin = m.fusion_concat_proj(torch.cat([nlm_q, emb], dim=-1))
         nres = m.residual_lm.step(rin, rk, rv, pos, mask)
         return stop, nlm_q[:, 0, :], nres[:, 0, :]
+
+    def _patch_step(self, b, lm_h, res_h, prefix_cond, x, pos, caches, cache_len, sched):
+        """One audio patch: flow-match the patch from noise x, then advance the LMs. No host syncs."""
+        m = self.model
+        dts, ws, t_embs, zero = sched
+        mu = torch.cat([m.lm_to_dit_proj(lm_h), m.res_to_dit_proj(res_h)], dim=-1).reshape(b, 2, -1)
+        both_mu = torch.cat([mu, torch.zeros_like(mu)], dim=0)
+        cp = m.estimator.cond_proj(prefix_cond)
+        both_cond = torch.cat([cp, cp], dim=0)
+        for j in range(zero, len(ws)):
+            x = self._flow_step(b, x, both_mu, t_embs[j], both_cond, ws[j], dts[j])
+        stop, nlm, nres = self._ar_step(lm_h, x, pos, caches, cache_len)
+        return stop, x, nlm, nres
+
+    def _graph_runner(self, b, cache_len, sched_key, sched):
+        """CUDA-graph one patch step for this (batch, cache length, schedule); static buffers reused per call."""
+        key = (b, cache_len, sched_key)
+        if key in self._graphs:
+            return self._graphs[key]
+        dev, dt, H = self.device, self.dtype, self.cfg["backbone"]["hidden_size"]
+        nb, nr = len(self.model.base_lm.layers), len(self.model.residual_lm.layers)
+        kv = lambda: torch.zeros(b, self.cfg["backbone"]["num_kv_heads"], cache_len,
+                                 self.cfg["backbone"]["head_dim"], dtype=dt, device=dev)
+        st = {"lm_h": torch.zeros(b, H, dtype=dt, device=dev), "res_h": torch.zeros(b, H, dtype=dt, device=dev),
+              "cond": torch.zeros(b, self.patch_size, self.feat_dim, dtype=dt, device=dev),
+              "x": torch.zeros(b, self.patch_size, self.feat_dim, dtype=dt, device=dev),
+              "pos": torch.zeros(1, dtype=torch.long, device=dev),
+              "caches": ([kv() for _ in range(nb)], [kv() for _ in range(nb)],
+                         [kv() for _ in range(nr)], [kv() for _ in range(nr)])}
+        run = lambda: self._patch_step(b, st["lm_h"], st["res_h"], st["cond"], st["x"], st["pos"],
+                                       st["caches"], cache_len, sched)
+        s = torch.cuda.Stream()
+        s.wait_stream(torch.cuda.current_stream())
+        with torch.cuda.stream(s):
+            for _ in range(2):
+                run()
+        torch.cuda.current_stream().wait_stream(s)
+        g = torch.cuda.CUDAGraph()
+        with torch.cuda.graph(g):
+            st["out"] = run()
+        st["graph"] = g
+        self._graphs[key] = st
+        return st
 
     def _prepare_prefix(self, text, voice, style):
         if voice not in self.voices:
@@ -631,23 +678,31 @@ class CaramelEngine:
             gens.append(torch.randn(cap, 1, self.patch_size, self.feat_dim, generator=g,
                                     device=self.device, dtype=torch.float32).to(self.dtype))
         noise = torch.cat(gens, dim=1)
-        dts, ws, t_embs, zero = self._get_schedule(steps, schedule)
+        sched = self._get_schedule(steps, schedule)
+        st = None
+        if self.use_graphs:
+            st = self._graph_runner(b, cache_len, (steps, schedule), sched)
+            st["lm_h"].copy_(lm_h); st["res_h"].copy_(res_h); st["cond"].copy_(prefix_cond)
+            for dst, src in zip(st["caches"], caches):
+                for d_, s_ in zip(dst, src):
+                    d_.copy_(s_)
 
         seqs = [[] for _ in range(b)]
         done = [False] * b
         finish_lens = []
         runaway_cap = cap
         for i in range(cap):
-            mu = torch.cat([m.lm_to_dit_proj(lm_h), m.res_to_dit_proj(res_h)], dim=-1).reshape(b, 2, -1)
-            both_mu = torch.cat([mu, torch.zeros_like(mu)], dim=0)
-            cp = m.estimator.cond_proj(prefix_cond)
-            both_cond = torch.cat([cp, cp], dim=0)
-            x = noise[i]
-            for j in range(zero, steps):
-                x = self._flow_step(b, x, both_mu, t_embs[j], both_cond, ws[j], dts[j])
-            pred = x
-            stop, lm_h, res_h = self._ar_step(lm_h, pred, prefix_len + i, caches, cache_len)
-            prefix_cond = pred
+            if st is not None:
+                st["x"].copy_(noise[i]); st["pos"].fill_(prefix_len + i)
+                st["graph"].replay()
+                stop, pred, nlm, nres = st["out"]
+                pred = pred.clone()
+                st["lm_h"].copy_(nlm); st["res_h"].copy_(nres); st["cond"].copy_(pred)
+            else:
+                pos = torch.tensor([prefix_len + i], dtype=torch.long, device=self.device)
+                stop, pred, lm_h, res_h = self._patch_step(b, lm_h, res_h, prefix_cond, noise[i], pos,
+                                                           caches, cache_len, sched)
+                prefix_cond = pred
             stops = stop.tolist()
             for k in range(b):
                 if not done[k]:
@@ -709,10 +764,12 @@ def main():
     p.add_argument("--best-of", type=int, default=4, choices=(1, 2, 3, 4))
     p.add_argument("--device", default=None, help="cuda or cpu (default: cuda if available)")
     p.add_argument("--dtype", default="bfloat16", choices=("bfloat16", "float16", "float32"))
+    p.add_argument("--no-graphs", action="store_true", help="plain eager PyTorch (slower; for checking)")
     a = p.parse_args()
     if not (WEIGHTS / "model.safetensors").exists():
         p.error(f"the model isn't in {WEIGHTS}. README.md has the download command.")
     eng = CaramelEngine(device=a.device, dtype=a.dtype)
+    eng.use_graphs = eng.use_graphs and not a.no_graphs
     path, dur, took = eng.generate(a.text, voice=a.voice, seed=a.seed, steps=a.steps, style=a.tone,
                                    schedule=a.schedule, output=a.output, best_of=a.best_of)
     print(f"Saved {path} ({dur:.2f}s audio in {took:.2f}s) {eng.last_info}")
