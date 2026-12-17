@@ -1,0 +1,42 @@
+[
+ {
+  "name": "boy_easy",
+  "role": "boy",
+  "f0_range": [
+   100,
+   175
+  ],
+  "desc": "An adult man in his mid-twenties with a relaxed, medium-low voice, easygoing and curious, a little goofy, natural American accent, clean close-mic recording",
+  "ref_text": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+ },
+ {
+  "name": "boy_dry",
+  "role": "boy",
+  "f0_range": [
+   95,
+   170
+  ],
+  "desc": "An adult man of about twenty-five with a warm baritone voice, laid-back and wry, asks questions with mild disbelief, American accent, clean studio recording",
+  "ref_text": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+ },
+ {
+  "name": "girl_smart",
+  "role": "girl",
+  "f0_range": [
+   170,
+   250
+  ],
+  "desc": "An adult woman in her mid-twenties with a confident, medium-pitched voice, articulate and a little teasing, explains things clearly, American accent, clean studio recording",
+  "ref_text": "Okay, so here's the thing. The pyramids were already two thousand years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+ },
+ {
+  "name": "girl_calm",
+  "role": "girl",
+  "f0_range": [
+   165,
+   240
+  ],
+  "desc": "An adult woman of about twenty-five with a warm, relaxed mid-range voice, self-assured and witty, conversational, American accent, professional studio quality",
+  "ref_text": "Okay, so here's the thing. The pyramids were already two thousand years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+ }
+]

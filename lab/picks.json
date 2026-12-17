@@ -1,0 +1,925 @@
+{
+ "boy_curious": {
+  "best": "lab\\takes\\boy_curious\\take1.wav",
+  "rows": [
+   {
+    "hnr": 0.725,
+    "fry": 0.007,
+    "flat": 0.0041,
+    "floor_db": -77.1,
+    "f0": 225.4,
+    "file": "lab\\takes\\boy_curious\\take0.wav",
+    "wer": 0.0,
+    "dur": 8.0,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.785,
+    "fry": 0.0,
+    "flat": 0.0068,
+    "floor_db": -79.8,
+    "f0": 285.7,
+    "file": "lab\\takes\\boy_curious\\take1.wav",
+    "wer": 0.0,
+    "dur": 8.48,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way! Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.677,
+    "fry": 0.032,
+    "flat": 0.0096,
+    "floor_db": -66.2,
+    "f0": 216.2,
+    "file": "lab\\takes\\boy_curious\\take2.wav",
+    "wer": 0.0,
+    "dur": 7.84,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.754,
+    "fry": 0.002,
+    "flat": 0.0052,
+    "floor_db": -65.0,
+    "f0": 266.7,
+    "file": "lab\\takes\\boy_curious\\take3.wav",
+    "wer": 0.0,
+    "dur": 7.2,
+    "heard": "Wait, hold on, so the pyramids were already ancient when Cleopatra was born? No way! Okay, okay, start from the beginning, I'm listening."
+   },
+   {
+    "hnr": 0.745,
+    "fry": 0.003,
+    "flat": 0.0029,
+    "floor_db": -77.7,
+    "f0": 216.2,
+    "file": "lab\\takes\\boy_curious\\take4.wav",
+    "wer": 0.0,
+    "dur": 6.88,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.72,
+    "fry": 0.007,
+    "flat": 0.0049,
+    "floor_db": -76.4,
+    "f0": 231.9,
+    "file": "lab\\takes\\boy_curious\\take5.wav",
+    "wer": 0.0,
+    "dur": 7.68,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   }
+  ]
+ },
+ "boy_chill": {
+  "best": "lab\\takes\\boy_chill\\take0.wav",
+  "rows": [
+   {
+    "hnr": 0.668,
+    "fry": 0.0,
+    "flat": 0.0047,
+    "floor_db": -46.9,
+    "f0": 220.7,
+    "file": "lab\\takes\\boy_chill\\take0.wav",
+    "wer": 0.0,
+    "dur": 6.72,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.657,
+    "fry": 0.0,
+    "flat": 0.0019,
+    "floor_db": -44.3,
+    "f0": 164.9,
+    "file": "lab\\takes\\boy_chill\\take1.wav",
+    "wer": 0.0,
+    "dur": 7.36,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.426,
+    "fry": 0.075,
+    "flat": 0.0091,
+    "floor_db": -32.4,
+    "f0": 120.8,
+    "file": "lab\\takes\\boy_chill\\take2.wav",
+    "wer": 0.0,
+    "dur": 7.36,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.735,
+    "fry": 0.005,
+    "flat": 0.0028,
+    "floor_db": -43.9,
+    "f0": 213.3,
+    "file": "lab\\takes\\boy_chill\\take3.wav",
+    "wer": 0.0,
+    "dur": 6.56,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.636,
+    "fry": 0.009,
+    "flat": 0.0017,
+    "floor_db": -61.5,
+    "f0": 177.8,
+    "file": "lab\\takes\\boy_chill\\take4.wav",
+    "wer": 0.0,
+    "dur": 6.4,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.512,
+    "fry": 0.009,
+    "flat": 0.0053,
+    "floor_db": -38.6,
+    "f0": 219.2,
+    "file": "lab\\takes\\boy_chill\\take5.wav",
+    "wer": 0.0,
+    "dur": 9.12,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   }
+  ]
+ },
+ "boy_bright": {
+  "best": "lab\\takes\\boy_bright\\take0.wav",
+  "rows": [
+   {
+    "hnr": 0.701,
+    "fry": 0.0,
+    "flat": 0.0058,
+    "floor_db": -80.3,
+    "f0": 242.4,
+    "file": "lab\\takes\\boy_bright\\take0.wav",
+    "wer": 0.0,
+    "dur": 7.04,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.644,
+    "fry": 0.007,
+    "flat": 0.0064,
+    "floor_db": -66.8,
+    "f0": 271.2,
+    "file": "lab\\takes\\boy_bright\\take1.wav",
+    "wer": 0.0,
+    "dur": 6.56,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way! Okay, okay, start from the beginning! I'm listening!"
+   },
+   {
+    "hnr": 0.659,
+    "fry": 0.014,
+    "flat": 0.0175,
+    "floor_db": -97.3,
+    "f0": 326.5,
+    "file": "lab\\takes\\boy_bright\\take2.wav",
+    "wer": 0.0,
+    "dur": 7.36,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way! Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.734,
+    "fry": 0.003,
+    "flat": 0.0056,
+    "floor_db": -66.7,
+    "f0": 254.0,
+    "file": "lab\\takes\\boy_bright\\take3.wav",
+    "wer": 0.0,
+    "dur": 7.36,
+    "heard": "Wait, hold on! So the pyramids were already ancient when Cleopatra was born? No way! Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.757,
+    "fry": 0.006,
+    "flat": 0.0025,
+    "floor_db": -73.3,
+    "f0": 235.3,
+    "file": "lab\\takes\\boy_bright\\take4.wav",
+    "wer": 0.0,
+    "dur": 6.24,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.658,
+    "fry": 0.008,
+    "flat": 0.0092,
+    "floor_db": -94.6,
+    "f0": 266.7,
+    "file": "lab\\takes\\boy_bright\\take5.wav",
+    "wer": 0.0,
+    "dur": 7.36,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   }
+  ]
+ },
+ "girl_confident": {
+  "best": "lab\\takes\\girl_confident\\take3.wav",
+  "rows": [
+   {
+    "hnr": 0.782,
+    "fry": 0.0,
+    "flat": 0.0021,
+    "floor_db": -80.8,
+    "f0": 290.9,
+    "file": "lab\\takes\\girl_confident\\take0.wav",
+    "wer": 0.032,
+    "dur": 8.96,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.742,
+    "fry": 0.0,
+    "flat": 0.0025,
+    "floor_db": -78.1,
+    "f0": 266.7,
+    "file": "lab\\takes\\girl_confident\\take1.wav",
+    "wer": 0.032,
+    "dur": 9.28,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.797,
+    "fry": 0.0,
+    "flat": 0.0014,
+    "floor_db": -75.0,
+    "f0": 275.9,
+    "file": "lab\\takes\\girl_confident\\take2.wav",
+    "wer": 0.032,
+    "dur": 10.24,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.792,
+    "fry": 0.0,
+    "flat": 0.0009,
+    "floor_db": -82.9,
+    "f0": 280.7,
+    "file": "lab\\takes\\girl_confident\\take3.wav",
+    "wer": 0.032,
+    "dur": 8.48,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.772,
+    "fry": 0.002,
+    "flat": 0.002,
+    "floor_db": -79.0,
+    "f0": 262.3,
+    "file": "lab\\takes\\girl_confident\\take4.wav",
+    "wer": 0.032,
+    "dur": 8.8,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.789,
+    "fry": 0.0,
+    "flat": 0.0016,
+    "floor_db": -77.5,
+    "f0": 280.7,
+    "file": "lab\\takes\\girl_confident\\take5.wav",
+    "wer": 0.032,
+    "dur": 8.32,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   }
+  ]
+ },
+ "girl_warm": {
+  "best": "lab\\takes\\girl_warm\\take2.wav",
+  "rows": [
+   {
+    "hnr": 0.776,
+    "fry": 0.002,
+    "flat": 0.0012,
+    "floor_db": -77.8,
+    "f0": 271.2,
+    "file": "lab\\takes\\girl_warm\\take0.wav",
+    "wer": 0.032,
+    "dur": 9.76,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.8,
+    "fry": 0.0,
+    "flat": 0.0021,
+    "floor_db": -60.4,
+    "f0": 290.9,
+    "file": "lab\\takes\\girl_warm\\take1.wav",
+    "wer": 0.032,
+    "dur": 10.56,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.829,
+    "fry": 0.0,
+    "flat": 0.0012,
+    "floor_db": -61.0,
+    "f0": 266.7,
+    "file": "lab\\takes\\girl_warm\\take2.wav",
+    "wer": 0.032,
+    "dur": 10.24,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.798,
+    "fry": 0.0,
+    "flat": 0.0014,
+    "floor_db": -70.8,
+    "f0": 238.8,
+    "file": "lab\\takes\\girl_warm\\take3.wav",
+    "wer": 0.032,
+    "dur": 9.76,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.796,
+    "fry": 0.0,
+    "flat": 0.0013,
+    "floor_db": -66.7,
+    "f0": 285.7,
+    "file": "lab\\takes\\girl_warm\\take4.wav",
+    "wer": 0.032,
+    "dur": 10.4,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.824,
+    "fry": 0.0,
+    "flat": 0.0011,
+    "floor_db": -64.3,
+    "f0": 275.9,
+    "file": "lab\\takes\\girl_warm\\take5.wav",
+    "wer": 0.032,
+    "dur": 9.92,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   }
+  ]
+ },
+ "girl_sharp": {
+  "best": "lab\\takes\\girl_sharp\\take0.wav",
+  "rows": [
+   {
+    "hnr": 0.756,
+    "fry": 0.004,
+    "flat": 0.0034,
+    "floor_db": -78.0,
+    "f0": 313.7,
+    "file": "lab\\takes\\girl_sharp\\take0.wav",
+    "wer": 0.032,
+    "dur": 8.0,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.75,
+    "fry": 0.003,
+    "flat": 0.0037,
+    "floor_db": -54.6,
+    "f0": 301.9,
+    "file": "lab\\takes\\girl_sharp\\take1.wav",
+    "wer": 0.032,
+    "dur": 7.52,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.759,
+    "fry": 0.007,
+    "flat": 0.0072,
+    "floor_db": -163.3,
+    "f0": 301.9,
+    "file": "lab\\takes\\girl_sharp\\take2.wav",
+    "wer": 0.032,
+    "dur": 9.6,
+    "heard": "Okay, so here's the thing the pyramids were already 2,000 years old when Cleopatra was born She lived closer to us than to the people who built them wild, right?"
+   },
+   {
+    "hnr": 0.719,
+    "fry": 0.002,
+    "flat": 0.0028,
+    "floor_db": -86.7,
+    "f0": 258.1,
+    "file": "lab\\takes\\girl_sharp\\take3.wav",
+    "wer": 0.032,
+    "dur": 8.32,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.701,
+    "fry": 0.0,
+    "flat": 0.0041,
+    "floor_db": -73.4,
+    "f0": 307.7,
+    "file": "lab\\takes\\girl_sharp\\take4.wav",
+    "wer": 0.032,
+    "dur": 9.28,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.703,
+    "fry": 0.007,
+    "flat": 0.005,
+    "floor_db": -58.2,
+    "f0": 271.2,
+    "file": "lab\\takes\\girl_sharp\\take5.wav",
+    "wer": 0.032,
+    "dur": 7.36,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   }
+  ]
+ },
+ "streamer2": {
+  "best": "lab\\takes\\streamer2\\take1.wav",
+  "rows": [
+   {
+    "hnr": 0.742,
+    "fry": 0.006,
+    "flat": 0.0054,
+    "floor_db": -76.2,
+    "f0": 238.8,
+    "file": "lab\\takes\\streamer2\\take0.wav",
+    "wer": 0.154,
+    "dur": 8.48,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.708,
+    "fry": 0.0,
+    "flat": 0.0039,
+    "floor_db": -95.0,
+    "f0": 195.1,
+    "file": "lab\\takes\\streamer2\\take1.wav",
+    "wer": 0.154,
+    "dur": 9.6,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.67,
+    "fry": 0.006,
+    "flat": 0.009,
+    "floor_db": -64.8,
+    "f0": 235.3,
+    "file": "lab\\takes\\streamer2\\take2.wav",
+    "wer": 0.154,
+    "dur": 8.16,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.706,
+    "fry": 0.002,
+    "flat": 0.0064,
+    "floor_db": -86.7,
+    "f0": 246.2,
+    "file": "lab\\takes\\streamer2\\take3.wav",
+    "wer": 0.154,
+    "dur": 8.64,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.759,
+    "fry": 0.004,
+    "flat": 0.0049,
+    "floor_db": -61.8,
+    "f0": 266.7,
+    "file": "lab\\takes\\streamer2\\take4.wav",
+    "wer": 0.154,
+    "dur": 8.32,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.79,
+    "fry": 0.002,
+    "flat": 0.0062,
+    "floor_db": -84.8,
+    "f0": 271.2,
+    "file": "lab\\takes\\streamer2\\take5.wav",
+    "wer": 0.154,
+    "dur": 8.96,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   }
+  ]
+ },
+ "alto2": {
+  "best": "lab\\takes\\alto2\\take1.wav",
+  "rows": [
+   {
+    "hnr": 0.692,
+    "fry": 0.0,
+    "flat": 0.0018,
+    "floor_db": -38.9,
+    "f0": 163.3,
+    "file": "lab\\takes\\alto2\\take0.wav",
+    "wer": 0.154,
+    "dur": 11.04,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.782,
+    "fry": 0.011,
+    "flat": 0.0018,
+    "floor_db": -59.5,
+    "f0": 260.2,
+    "file": "lab\\takes\\alto2\\take1.wav",
+    "wer": 0.154,
+    "dur": 10.08,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.731,
+    "fry": 0.013,
+    "flat": 0.0024,
+    "floor_db": -69.8,
+    "f0": 192.8,
+    "file": "lab\\takes\\alto2\\take2.wav",
+    "wer": 0.154,
+    "dur": 9.6,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.737,
+    "fry": 0.012,
+    "flat": 0.0017,
+    "floor_db": -68.1,
+    "f0": 179.8,
+    "file": "lab\\takes\\alto2\\take3.wav",
+    "wer": 0.154,
+    "dur": 10.08,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.746,
+    "fry": 0.005,
+    "flat": 0.0023,
+    "floor_db": -155.5,
+    "f0": 200.0,
+    "file": "lab\\takes\\alto2\\take4.wav",
+    "wer": 0.154,
+    "dur": 10.24,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.705,
+    "fry": 0.007,
+    "flat": 0.002,
+    "floor_db": -67.0,
+    "f0": 150.9,
+    "file": "lab\\takes\\alto2\\take5.wav",
+    "wer": 0.154,
+    "dur": 11.52,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   }
+  ]
+ },
+ "gravel2": {
+  "best": "lab\\takes\\gravel2\\take1.wav",
+  "rows": [
+   {
+    "hnr": 0.497,
+    "fry": 0.18,
+    "flat": 0.0017,
+    "floor_db": -48.3,
+    "f0": 101.3,
+    "file": "lab\\takes\\gravel2\\take0.wav",
+    "wer": 0.154,
+    "dur": 12.0,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.662,
+    "fry": 0.002,
+    "flat": 0.0006,
+    "floor_db": -46.3,
+    "f0": 111.1,
+    "file": "lab\\takes\\gravel2\\take1.wav",
+    "wer": 0.154,
+    "dur": 13.76,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.559,
+    "fry": 0.102,
+    "flat": 0.0009,
+    "floor_db": -60.4,
+    "f0": 87.9,
+    "file": "lab\\takes\\gravel2\\take2.wav",
+    "wer": 0.154,
+    "dur": 11.68,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.604,
+    "fry": 0.052,
+    "flat": 0.0018,
+    "floor_db": -58.1,
+    "f0": 103.2,
+    "file": "lab\\takes\\gravel2\\take3.wav",
+    "wer": 0.154,
+    "dur": 11.52,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.559,
+    "fry": 0.05,
+    "flat": 0.0025,
+    "floor_db": -75.5,
+    "f0": 101.3,
+    "file": "lab\\takes\\gravel2\\take4.wav",
+    "wer": 0.154,
+    "dur": 11.36,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   },
+   {
+    "hnr": 0.614,
+    "fry": 0.041,
+    "flat": 0.0017,
+    "floor_db": -77.9,
+    "f0": 101.3,
+    "file": "lab\\takes\\gravel2\\take5.wav",
+    "wer": 0.154,
+    "dur": 12.96,
+    "heard": "Every chess game starts the same way. 32 pieces, 64 squares, and one simple question. What does your opponent actually want? Let's find out."
+   }
+  ]
+ },
+ "boy_easy": {
+  "best": "lab\\takes\\boy_easy\\take1.wav",
+  "rows": [
+   {
+    "hnr": 0.62,
+    "fry": 0.012,
+    "flat": 0.0054,
+    "floor_db": -75.4,
+    "f0": 203.8,
+    "file": "lab\\takes\\boy_easy\\take0.wav",
+    "wer": 0.0,
+    "dur": 10.08,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.621,
+    "fry": 0.017,
+    "flat": 0.0027,
+    "floor_db": -43.1,
+    "f0": 141.6,
+    "file": "lab\\takes\\boy_easy\\take1.wav",
+    "wer": 0.0,
+    "dur": 7.68,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.438,
+    "fry": 0.024,
+    "flat": 0.0129,
+    "floor_db": -39.0,
+    "f0": 200.0,
+    "file": "lab\\takes\\boy_easy\\take2.wav",
+    "wer": 0.0,
+    "dur": 6.72,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.698,
+    "fry": 0.0,
+    "flat": 0.0025,
+    "floor_db": -60.3,
+    "f0": 183.9,
+    "file": "lab\\takes\\boy_easy\\take3.wav",
+    "wer": 0.0,
+    "dur": 7.68,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.67,
+    "fry": 0.0,
+    "flat": 0.0019,
+    "floor_db": -72.4,
+    "f0": 205.1,
+    "file": "lab\\takes\\boy_easy\\take4.wav",
+    "wer": 0.0,
+    "dur": 7.2,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.661,
+    "fry": 0.004,
+    "flat": 0.0035,
+    "floor_db": -164.6,
+    "f0": 190.5,
+    "file": "lab\\takes\\boy_easy\\take5.wav",
+    "wer": 0.0,
+    "dur": 8.96,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   }
+  ]
+ },
+ "boy_dry": {
+  "best": "lab\\takes\\boy_dry\\take3.wav",
+  "rows": [
+   {
+    "hnr": 0.704,
+    "fry": 0.005,
+    "flat": 0.0043,
+    "floor_db": -77.3,
+    "f0": 188.2,
+    "file": "lab\\takes\\boy_dry\\take0.wav",
+    "wer": 0.0,
+    "dur": 9.28,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.729,
+    "fry": 0.005,
+    "flat": 0.0018,
+    "floor_db": -170.2,
+    "f0": 197.5,
+    "file": "lab\\takes\\boy_dry\\take1.wav",
+    "wer": 0.0,
+    "dur": 8.64,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way! Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.497,
+    "fry": 0.126,
+    "flat": 0.0073,
+    "floor_db": -72.7,
+    "f0": 105.3,
+    "file": "lab\\takes\\boy_dry\\take2.wav",
+    "wer": 0.0,
+    "dur": 9.28,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay. Start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.563,
+    "fry": 0.007,
+    "flat": 0.0064,
+    "floor_db": -60.2,
+    "f0": 132.8,
+    "file": "lab\\takes\\boy_dry\\take3.wav",
+    "wer": 0.0,
+    "dur": 6.88,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.711,
+    "fry": 0.008,
+    "flat": 0.0027,
+    "floor_db": -75.1,
+    "f0": 228.6,
+    "file": "lab\\takes\\boy_dry\\take4.wav",
+    "wer": 0.0,
+    "dur": 6.88,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born? No way. Okay, okay, start from the beginning. I'm listening."
+   },
+   {
+    "hnr": 0.702,
+    "fry": 0.011,
+    "flat": 0.0062,
+    "floor_db": -79.8,
+    "f0": 202.5,
+    "file": "lab\\takes\\boy_dry\\take5.wav",
+    "wer": 0.0,
+    "dur": 9.44,
+    "heard": "Wait, hold on. So the pyramids were already ancient when Cleopatra was born. No way. Okay, okay. Start from the beginning. I'm listening."
+   }
+  ]
+ },
+ "girl_smart": {
+  "best": "lab\\takes\\girl_smart\\take2.wav",
+  "rows": [
+   {
+    "hnr": 0.669,
+    "fry": 0.0,
+    "flat": 0.0047,
+    "floor_db": -37.3,
+    "f0": 210.5,
+    "file": "lab\\takes\\girl_smart\\take0.wav",
+    "wer": 0.032,
+    "dur": 9.76,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.641,
+    "fry": 0.017,
+    "flat": 0.0011,
+    "floor_db": -41.7,
+    "f0": 166.7,
+    "file": "lab\\takes\\girl_smart\\take1.wav",
+    "wer": 0.032,
+    "dur": 8.96,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.795,
+    "fry": 0.009,
+    "flat": 0.0015,
+    "floor_db": -43.0,
+    "f0": 235.3,
+    "file": "lab\\takes\\girl_smart\\take2.wav",
+    "wer": 0.097,
+    "dur": 11.36,
+    "heard": "OK, so here's the thing. The pyramids were already 2000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.706,
+    "fry": 0.012,
+    "flat": 0.0036,
+    "floor_db": -43.2,
+    "f0": 168.4,
+    "file": "lab\\takes\\girl_smart\\take3.wav",
+    "wer": 0.097,
+    "dur": 9.28,
+    "heard": "OK, so here's the thing. The pyramids were already 2000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.789,
+    "fry": 0.004,
+    "flat": 0.002,
+    "floor_db": -37.4,
+    "f0": 231.9,
+    "file": "lab\\takes\\girl_smart\\take4.wav",
+    "wer": 0.032,
+    "dur": 10.08,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.787,
+    "fry": 0.004,
+    "flat": 0.0023,
+    "floor_db": -44.7,
+    "f0": 242.4,
+    "file": "lab\\takes\\girl_smart\\take5.wav",
+    "wer": 0.097,
+    "dur": 9.28,
+    "heard": "OK, so here's the thing. The pyramids were already 2000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   }
+  ]
+ },
+ "girl_calm": {
+  "best": "lab\\takes\\girl_calm\\take2.wav",
+  "rows": [
+   {
+    "hnr": 0.75,
+    "fry": 0.0,
+    "flat": 0.0034,
+    "floor_db": -33.1,
+    "f0": 210.5,
+    "file": "lab\\takes\\girl_calm\\take0.wav",
+    "wer": 0.065,
+    "dur": 9.92,
+    "heard": "OK, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.756,
+    "fry": 0.008,
+    "flat": 0.0016,
+    "floor_db": -40.0,
+    "f0": 235.3,
+    "file": "lab\\takes\\girl_calm\\take1.wav",
+    "wer": 0.032,
+    "dur": 11.04,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.781,
+    "fry": 0.0,
+    "flat": 0.0018,
+    "floor_db": -42.0,
+    "f0": 219.2,
+    "file": "lab\\takes\\girl_calm\\take2.wav",
+    "wer": 0.032,
+    "dur": 9.28,
+    "heard": "okay so here's the thing the pyramids were already 2 000 years old when cleopatra was born she lived closer to us than to the people who built them wild right"
+   },
+   {
+    "hnr": 0.783,
+    "fry": 0.012,
+    "flat": 0.0031,
+    "floor_db": -51.9,
+    "f0": 228.6,
+    "file": "lab\\takes\\girl_calm\\take3.wav",
+    "wer": 0.032,
+    "dur": 10.56,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.734,
+    "fry": 0.007,
+    "flat": 0.0039,
+    "floor_db": -57.0,
+    "f0": 210.5,
+    "file": "lab\\takes\\girl_calm\\take4.wav",
+    "wer": 0.032,
+    "dur": 8.32,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   },
+   {
+    "hnr": 0.718,
+    "fry": 0.008,
+    "flat": 0.0035,
+    "floor_db": -58.7,
+    "f0": 222.2,
+    "file": "lab\\takes\\girl_calm\\take5.wav",
+    "wer": 0.032,
+    "dur": 10.72,
+    "heard": "Okay, so here's the thing. The pyramids were already 2,000 years old when Cleopatra was born. She lived closer to us than to the people who built them. Wild, right?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "hook",
+  "text": "Black won White's queen on move five. Two moves later, Black was checkmated.",
+  "check": "Black won White's queen on move five. Two moves later, Black was checkmated."
+ },
+ {
+  "id": "open2",
+  "text": "E four, E five. Bishop C four, D six. Knight ef-three, knight C six. Knight C three, bishop G four.",
+  "check": "E four, E five. Bishop C four, D six. Knight F three, knight C six. Knight C three, bishop G four."
+ },
+ {
+  "id": "choose",
+  "text": "You're Black. The queen is free. Do you take it?",
+  "check": "You're Black. The queen is free. Do you take it?"
+ },
+ {
+  "id": "mate",
+  "text": "Bishop takes ef-seven, check. King E seven, the only square. Knight D five. Checkmate, by three small pieces.",
+  "check": "Bishop takes F seven, check. King E seven, the only square. Knight D five. Checkmate, by three small pieces."
+ },
+ {
+  "id": "lesson",
+  "text": "A free queen is a question, not a gift.",
+  "check": "A free queen is a question, not a gift."
+ }
+]

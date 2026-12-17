@@ -1,0 +1,9 @@
+[
+ {"who": "boy", "text": "Okay, real question. Why is it called a light-year if it's a distance?"},
+ {"who": "girl", "text": "Because it's how far light travels in one year. About nine and a half trillion kilometers."},
+ {"who": "boy", "text": "Wait. Trillion? With a T?", "tone": "excited"},
+ {"who": "girl", "text": "With a T. And the nearest star is more than four of those away.", "tone": "happy"},
+ {"who": "boy", "text": "So when I look at it... I'm seeing it from four years ago?", "tone": "thinking"},
+ {"who": "girl", "text": "Exactly. You're basically looking at a photo that took four years to arrive."},
+ {"who": "boy", "text": "Okay, that's honestly kind of creepy."}
+]

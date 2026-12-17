@@ -397,7 +397,7 @@ class CaramelVocoder:
 # Mastering and candidate scoring: copied unchanged from caramel.py (numpy only)
 # ---------------------------------------------------------------------------
 
-def _master_audio(audio: np.ndarray, rate: int = SAMPLE_RATE, target_lufs: float = -16.0) -> np.ndarray:
+def _master_audio(audio: np.ndarray, rate: int = SAMPLE_RATE, target_lufs: float = -16.0, opus: bool = True) -> np.ndarray:
     x = np.asarray(audio, dtype=np.float64)
     if np.max(np.abs(x)) < 0.001:
         return x.astype(np.float32)
@@ -409,7 +409,7 @@ def _master_audio(audio: np.ndarray, rate: int = SAMPLE_RATE, target_lufs: float
     mid = -2.0 * math.cos(w)
     y = signal.lfilter([1.0 + alpha * a, mid, 1.0 - alpha * a],
                        [1.0 + alpha / a, mid, 1.0 - alpha / a], y)
-    ffmpeg = shutil.which("ffmpeg")
+    ffmpeg = shutil.which("ffmpeg") if opus else None
     if ffmpeg:
         scale = min(1.0, 0.80 / max(float(np.max(np.abs(y))), 1e-9))
         fmt = ["-f", "f32le", "-ar", str(rate), "-ac", "1"]
@@ -563,6 +563,7 @@ class CaramelEngine:
         self._sched_cache = {}
         self._graphs = {}
         self.use_graphs = self.device.type == "cuda"
+        self.opus_conditioning = True   # upstream passes every take through a 48 kb/s Opus "voip" round-trip
         self.last_info = {}
 
     def _get_schedule(self, n_steps, schedule):
@@ -739,7 +740,7 @@ class CaramelEngine:
                 wav = self.vocoder.decode(patches)
                 decoded.append((patches.float().cpu().numpy(), wav, stopped))
         best_idx = _score_candidates(decoded, self.voices[voice]["vec"], SAMPLE_RATE)
-        wav = _master_audio(decoded[best_idx][1], SAMPLE_RATE)
+        wav = _master_audio(decoded[best_idx][1], SAMPLE_RATE, opus=self.opus_conditioning)
         self.last_info = {"best_idx": best_idx, "stopped": [bool(s) for _, _, s in decoded],
                           "nan": bool(not np.isfinite(wav).all())}
 

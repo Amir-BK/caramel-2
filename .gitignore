@@ -7,3 +7,7 @@ weights/
 *.safetensors
 samples/
 voices_src/
+lab/takes/
+lab/out/
+lab/share/
+lab/*.npy
