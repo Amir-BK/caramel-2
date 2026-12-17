@@ -6,3 +6,4 @@ generations/
 weights/
 *.safetensors
 samples/
+voices_src/

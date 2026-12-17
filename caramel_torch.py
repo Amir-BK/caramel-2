@@ -549,6 +549,13 @@ class CaramelEngine:
                 "vec": raw[f"{v}.vec"].float().numpy()}
             for v in VOICES if f"{v}.bk" in raw
         }
+        custom = weights_dir / "voices_custom.safetensors"   # made by tools/make_voice.py
+        if custom.exists():
+            rc = load_file(str(custom))
+            for v in sorted({k.rsplit(".", 1)[0] for k in rc}):
+                self.voices[v] = {"bk": rc[f"{v}.bk"].to(dev, dt), "bv": rc[f"{v}.bv"].to(dev, dt),
+                                  "rk": rc[f"{v}.rk"].to(dev, dt), "rv": rc[f"{v}.rv"].to(dev, dt),
+                                  "vec": rc[f"{v}.vec"].float().numpy()}
         self.model = CaramelAcousticModel(self.cfg, dev)
         self.model.load_checkpoint(weights_dir / "model.safetensors", dt)
         self.model.to(dev).eval()
@@ -634,7 +641,7 @@ class CaramelEngine:
 
     def _prepare_prefix(self, text, voice, style):
         if voice not in self.voices:
-            raise ValueError(f"Unknown voice {voice!r}. Choose from: {', '.join(VOICES)}")
+            raise ValueError(f"Unknown voice {voice!r}. Choose from: {', '.join(self.voices)}")
         if style not in STYLES:
             raise ValueError(f"Unknown tone {style!r}. Choose from: {', '.join(STYLES)}")
         prompt_text = f"({STYLES[style]}){text}" if STYLES[style] else text
@@ -755,7 +762,7 @@ class CaramelEngine:
 def main():
     p = argparse.ArgumentParser(description="Caramel-2 speech synthesis on PyTorch (CUDA/CPU).")
     p.add_argument("text")
-    p.add_argument("-v", "--voice", choices=VOICES, default="caramel-2-female")
+    p.add_argument("-v", "--voice", default="caramel-2-female", help="built-in or a tools/make_voice.py voice")
     p.add_argument("--tone", choices=tuple(STYLES), default="normal")
     p.add_argument("--schedule", choices=tuple(SCHEDULES), default="cosine125_180")
     p.add_argument("-o", "--output", type=Path)
